@@ -3,6 +3,7 @@ import { TypeOrmModule } from '@nestjs/typeorm';
 import { AppController } from './app.controller';
 import { AppService } from './app.service';
 import { TasksModule } from './tasks/tasks.module';
+import { SeederModule } from './database/seeder.module';
 import { Task } from './tasks/entities/task.entity';
 
 @Module({
@@ -15,6 +16,7 @@ import { Task } from './tasks/entities/task.entity';
       logging: false,
     }),
     TasksModule,
+    SeederModule,
   ],
   controllers: [AppController],
   providers: [AppService],
